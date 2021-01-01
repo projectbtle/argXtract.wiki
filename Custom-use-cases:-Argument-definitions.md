@@ -16,10 +16,6 @@ An argument definition file has certain keys, which each have a set of possible 
 
 
 ## Example
-For our example, let's assume we are interested in an API call that we name *ExampleAPICall*, from a vendor *ExampleVendor*. 
-The argument definition file must therefore be named `ExampleAPICall.json`, and must be placed in `<root>/argxtract/resources/vendor/ExampleVendor/args/`.
-
-
 Let's assume ExampleAPICall has 3 arguments: the first two are inputs and the last is an output. The API call is defined as follows:
 ```
 ExampleAPICall(uint16 arg0, struct0 const *arg1, struct1 const *arg2);
