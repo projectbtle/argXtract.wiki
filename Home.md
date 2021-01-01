@@ -6,6 +6,6 @@ If you just want to test `argXtract`, then check out the "Getting started" page,
 
 <br>
 
-| [Getting started](https://github.com/projectbtle/argXtract/wiki/1-Start) | [Examples](https://github.com/projectbtle/argXtract/wiki/2-Examples) | [Operation](https://github.com/projectbtle/argXtract/wiki/3-Operation) | [Custom use cases](https://github.com/projectbtle/argXtract/wiki/4-Usage) | 
+| [Getting started](https://github.com/projectbtle/argXtract/wiki/Getting-started) | [Examples](https://github.com/projectbtle/argXtract/wiki/2-Examples) | [Operation](https://github.com/projectbtle/argXtract/wiki/3-Operation) | [Custom use cases](https://github.com/projectbtle/argXtract/wiki/4-Usage) | 
 | --- | --- | --- | --- | 
 | Downloading the repo and installing prerequisites | How to test the example binaries, using existing configurations | Details on the repo structure and how `argXtract` works | Configuring `argXtract` for your own use cases | 
