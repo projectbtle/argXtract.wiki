@@ -2,7 +2,7 @@
 * [Getting started](https://github.com/projectbtle/argXtract/wiki/1-Start)
 * [Examples](https://github.com/projectbtle/argXtract/wiki/2-Examples)
 * [How `argXtract` works](https://github.com/projectbtle/argXtract/wiki/3-Operation)
-* [How to use](https://github.com/projectbtle/argXtract/wiki/4-Usage)
+* [Custom use cases](https://github.com/projectbtle/argXtract/wiki/4-Usage)
   * [Providing API patterns](https://github.com/projectbtle/argXtract/wiki/4-Usage-Providing-API-patterns)
      * [SVC mode](https://github.com/projectbtle/argXtract/wiki/4-Usage-SVC-mode)
      * [Function mode](https://github.com/projectbtle/argXtract/wiki/4-Usage-Function-mode)
