@@ -1,5 +1,5 @@
 * [Home](https://github.com/projectbtle/argXtract/wiki/Home)
-* [Getting started](https://github.com/projectbtle/argXtract/wiki/1-Start)
+* [Getting started](https://github.com/projectbtle/argXtract/wiki/Getting-started)
 * [Examples](https://github.com/projectbtle/argXtract/wiki/2-Examples)
 * [How `argXtract` works](https://github.com/projectbtle/argXtract/wiki/3-Operation)
 * [Custom use cases](https://github.com/projectbtle/argXtract/wiki/4-Usage)
