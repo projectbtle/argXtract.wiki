@@ -1,3 +1,6 @@
+
+![argxtract_small](https://user-images.githubusercontent.com/29951305/103458078-9928f580-4cfc-11eb-8b3a-de2ed9bf490a.png)
+
 * [Home](https://github.com/projectbtle/argXtract/wiki/Home)
 * [Getting started](https://github.com/projectbtle/argXtract/wiki/Getting-started)
 * [Examples](https://github.com/projectbtle/argXtract/wiki/Examples)
