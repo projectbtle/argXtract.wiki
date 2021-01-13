@@ -17,7 +17,7 @@ The expected output is provided in `examples/nordic_ant/nordic_ant_output.json`.
 
 ## Testing ST BlueNRG (BLE) binaries
 ST uses normal functions for its configuration operations. To execute `argXtract` against the example ST BLE binary, use the following command from the project root folder:
-`python start.py -f examples/st_ble/st_ble.bin -M f -v stm`
+`python start.py -f examples/st_ble/st_ble.bin -M f -v stm -m 0`
 
 _Note the different **M**ode used in this command_
 
