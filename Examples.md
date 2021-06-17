@@ -21,7 +21,7 @@ ST uses normal functions for its configuration operations. To execute `argXtract
 
 _Note the different **M**ode used in this command_
 
-Because this test requires **function pattern matching**, i.e., identifying one function out of several hundred, it will take a lot longer than for the Nordic tests. 
+Because this test requires **function pattern matching**, i.e., identifying one function out of several hundred, it will take a lot longer (several hours) than for the Nordic tests. 
 
 The expected output is provided in `examples/st_ble/st_ble_output.json`. 
 
