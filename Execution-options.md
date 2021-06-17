@@ -73,7 +73,7 @@ Many functions call other functions, which in turn may call still more functions
 ### `-c`, `--console`
 By default, we only log messages from INFO and above (i.e., INFO, WARNING, ERROR, CRITICAL). If you want to get additional debugging info, use `-c d`. For the maximum level of logging, use `-c t` (trace). This will output the disassembled instructions, etc., and is probably too much logging for most situation.
 
-## Specialist analysese
+## Specialist analyses
 
 ### `-a`, `--app-code-base`
 If you know the application code base (i.e., offset), at which a binary should be loaded, then you can save some processing time by providing `argXtract` with that information. This can also help when a binary file is complex and `argXtract` is unable to estimate the code base.
