@@ -66,4 +66,4 @@ Remember that with ARM Cortex-M, input arguments are normally passed to a functi
         }
 ```
 
-If a function has a very high call depth (i.e., it calls many other functions iteratively), then the chances increase of the pattern matching failing. To handle this, analyze *intermediate* values that are generated and provide these within the test cases instead.
+If a function has a very high call depth (i.e., it calls many other functions iteratively), then the chances increase of the pattern matching failing. To handle this, analyse *intermediate* values that are generated and provide these within the test cases instead.
